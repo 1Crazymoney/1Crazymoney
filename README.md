@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @Sound$Money going to ban USURY Globally.
-- 
+- 👋 Hi, I’m @Sound$Money in progress;  baning USURY Globally.
+  
 - 👀 I’m interested in your skills and==&& intelligence...
 - 🌱 I’m currently learning to love ag-a.i.-n; Business,Code,Defi,Everything web3...technology, math, language, spiritual warfare...)
-- Remember it is just business... yes this is almost, the most, amazing work you are #lucky enough to find, yes, appears, phyallic...)
+- Remember it is just business... yes, this is almost the most amazing work you are #lucky enough to find, yes, appears, phallic...)
 - on a loving note...Catholic? Single? Woman==Female?
 - 💞️ I’m looking to collaborate on open source wife...
 <!---
